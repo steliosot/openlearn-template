@@ -1,0 +1,32 @@
+name: Introduction to Python
+shortTitle: PY
+description: Build a reading tracker in three weeks. Start with one book and a few lines of Python.
+weeks:
+  - title: Your first program
+    objectives:
+      - Run a Python file in Terminal
+      - Change the book title and page count
+    materials:
+      - title: Log your first reading session
+        path: week01/lesson.md
+      - title: book.py
+        path: week01/book.py
+  - title: Lists and totals
+    objectives:
+      - Find the first item in a list
+      - Add a reading day and check the new total
+    materials:
+      - title: Track several days
+        path: week02/lesson.md
+      - title: pages.py
+        path: week02/pages.py
+  - title: Loops and decisions
+    objectives:
+      - Trace how a loop counts days
+      - Test a day exactly at the goal
+      - Build a seven-day reading report
+    materials:
+      - title: Did you reach your goal?
+        path: week03/lesson.md
+      - title: report.py
+        path: week03/report.py
